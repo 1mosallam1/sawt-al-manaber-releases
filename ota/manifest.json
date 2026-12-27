@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.2.1",
-  "buildNumber": 7,
-  "releasedAt": "2026-12-27T20:24:06.201Z",
-  "changelog": "إتاحة التفاعل كلمة بكلمة ونطق الكلمة الواحدة والتفاسير والإعراب والتلوين والتعليقات داخل «صفحة المصحف» ووضع «ملء الشاشة» لجميع الـ ٦٠٤ صفحة مع تحميل مسبق للصفحات المجاورة، وإمكانية التبديل السريع لصورة المصحف المحفوظة.",
+  "version": "1.3.0",
+  "buildNumber": 8,
+  "releasedAt": "2026-12-27T20:47:28.078Z",
+  "changelog": "ترقية صفحة المصحف إلى نسخة مصحف المدينة الجديد (١٥ سطراً بخط QPC V2 الأصلي لكل صفحة)، تشغيل مستمر للصوت بدون انقطاع عند دخول الصفحات والتنقل بين الأقسام مع مشغل عائم، وتظليل مباشر للكلمة التي يقرأها القارئ بالضبط مع تقليب الصفحة تلقائياً.",
   "minNativeVersion": 3,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
-  "apkVersion": "1.2.1",
-  "apkVersionCode": 5,
+  "apkVersion": "1.3.0",
+  "apkVersionCode": 6,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3602862,
+  "totalSize": 3619082,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,20 +36,20 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-T_1HwxTg.js": {
-      "hash": "d2d01299162c58a83b326a89ec2835810b329501afdca8e981dc598e57474495",
-      "size": 242841
+    "assets/index-DMRgUfK_.css": {
+      "hash": "9d3634a7cb386d0227d9852e068436dda7e6c8d12eaac8aec29fd222edf98096",
+      "size": 56552
     },
-    "assets/index-ulAJy8yc.css": {
-      "hash": "c69349ecaa08e13be3fdf4437d61c6bf48033266222d9204f50b2ae8886e9431",
-      "size": 55406
+    "assets/index-bDIHjxXJ.js": {
+      "hash": "d8125c688281f48b6ffaf89e0f58fc29cea6e86a07ac844503a102f258cd4185",
+      "size": 257915
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-AKSbTqzz.js": {
-      "hash": "43b2f1d44e9441bc0773447653bad6361f34c47b665e9c2ff2297eaa58054253",
+    "assets/vendor-icons-DjKp0JqG.js": {
+      "hash": "0486ffe7374c11c0ba010b84bfb8820cf3a8d4199dff33243387af207fb60f12",
       "size": 24739
     },
     "assets/vendor-react-CI6SGl1L.js": {
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "3a7d0dd1d7823442be2ba443de035492dfad34f8c8778dfc77c89fed05f0577b",
+      "hash": "0556eff0ce4a73243d1aa2626b2249978a67993f761b0271de9981e7315b7f80",
       "size": 1927
     },
     "manifest.webmanifest": {
