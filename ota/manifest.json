@@ -2,14 +2,14 @@
   "appId": "com.manaber.islamic",
   "version": "1.0.0",
   "buildNumber": 1,
-  "releasedAt": "2026-12-27T16:41:30.057Z",
+  "releasedAt": "2026-12-27T16:45:57.601Z",
   "changelog": "الإصدار الأول من تطبيق صوت المنابر الإسلامية — مكتبة الخطب والمحاضرات، القرآن الكريم والأذكار، ومواقيت الصلاة.",
   "minNativeVersion": 1,
-  "apkUrl": "https://github.com/1mosallam1/sawt-al-manaber-releases/releases/latest/download/sawt-al-manaber.apk",
+  "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
   "apkVersion": "1.0.0",
   "apkVersionCode": 1,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3138461,
+  "totalSize": 3139221,
   "fileCount": 14,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,13 +36,13 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-BtFjS1Cj.css": {
-      "hash": "47c50c05b5158229c7cbd3e5033d0c3ea58fc36646ca09f13678d7506b36bd15",
-      "size": 48332
+    "assets/index-C89_F9Db.js": {
+      "hash": "4d5fe6631ffa89e0a32713a0b1de5ad4c0feee9cb9f34c08dae2bc0470ee0c61",
+      "size": 132969
     },
-    "assets/index-mb7FSFXi.js": {
-      "hash": "b2eae1ed8ba1d61e715865a1e7ad616f819ab64f37d1a007e0ea8ea3690b5cc6",
-      "size": 132970
+    "assets/index-EjIAtkSV.css": {
+      "hash": "364cf3bb91ea6105d86b286432b6797b32bcb9bcff70181a7420c6c010729f79",
+      "size": 49093
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
@@ -57,7 +57,7 @@
       "size": 223078
     },
     "index.html": {
-      "hash": "66cfa71a6349b580dc8446c126c2be3f8d7ffcaa9a5f10058e0fed57741bbb22",
+      "hash": "08f813a83a136488abcc0afa2a71e27fcc9b5c0b4618abd570c3dff0d66bb91b",
       "size": 1927
     },
     "manifest.webmanifest": {

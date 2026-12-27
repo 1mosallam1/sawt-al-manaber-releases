@@ -5,7 +5,7 @@
 2. **ملفات التحديثات التفاضلية (`ota/`)** حيث ينزّل التطبيق **الملفات التي تغيّرت فقط** (عبر بصمة SHA-256) دون إعادة تنزيل التطبيق بالكامل، مع إشعار فوري داخل التطبيق وعلى نظام أندرويد.
 
 ## 📲 تنزيل أحدث نسخة للأندرويد (APK)
-[**⬇️ اضغط هنا لتنزيل sawt-al-manaber.apk (v1.0.0)**](https://github.com/1mosallam1/sawt-al-manaber-releases/releases/latest/download/sawt-al-manaber.apk)
+[**⬇️ اضغط هنا لتنزيل sawt-al-manaber.apk (v1.0.0 — 2.5 MB)**](https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk)
 
 ## 🌐 نسخة الويب والآيفون (PWA)
 https://sawt-al-manaber-470160799133.europe-west2.run.app
