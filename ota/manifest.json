@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.4.1",
-  "buildNumber": 10,
-  "releasedAt": "2026-12-27T21:11:20.386Z",
-  "changelog": "إزالة الفيديوهات تماماً من قسم علوم القرآن وتحويل تبويب «إضافاتي» لإضافة موضوعاتك المكتوبة (تجويد، تفسير مكتوب، أسباب النزول، متشابهات، قراءات، فوائد)، وإبراز فيديوهات التفسير والتلاوات داخل المكتبة مع عدّادات، وتحسين اللون العاجي الدافئ للمصحف.",
+  "version": "1.4.2",
+  "buildNumber": 11,
+  "releasedAt": "2026-12-27T21:15:34.789Z",
+  "changelog": "إعادة تصميم صفحة المصحف لتطابق الشكل الهادئ المطلوب: خلفية عاجية صافية (#FFFAF1) بدون إطارات ثقيلة، كتابة اسم الجزء كاملاً بالعربية، شريط عنوان السورة الذهبي بالزخرفة البيضاء، خط QPC V2 الواضح (١٥ سطراً)، ومربع رقم الصفحة الأنيق أسفل الصفحة.",
   "minNativeVersion": 3,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
-  "apkVersion": "1.4.1",
-  "apkVersionCode": 8,
+  "apkVersion": "1.4.2",
+  "apkVersionCode": 9,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3640248,
+  "totalSize": 3642886,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,13 +36,13 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-CWQ-xM5L.js": {
-      "hash": "01fd423d4f1479d20f59575b6ce2a12d7621287788bba3b510f66f25f793e1d3",
-      "size": 278978
+    "assets/index-DBHV1kE-.js": {
+      "hash": "5f688e44eb7481733ed1ced3adcb18c9055f3863b589f1723f7630dbf76b3c6e",
+      "size": 280632
     },
-    "assets/index-DtkMFIrr.css": {
-      "hash": "bc01e5eeb87d25a4cd844e2613df0ceed4f821b8ad9695a1e70b1ddf3abccb63",
-      "size": 56655
+    "assets/index-DrI-lWPI.css": {
+      "hash": "db01b5d8f1cbc3189d0730ef84f4adc51cc75728593e98b8610cea33ee36e1fe",
+      "size": 57639
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "6b5e71ef94214220e4041b367389d03ae2a58aa9bcb841f2f0225f6cd49f322f",
+      "hash": "c6ffc63cdb011b2a6528cd77acada65e78b49d2966a7bca71b6cbfd883a72ee3",
       "size": 1927
     },
     "manifest.webmanifest": {
