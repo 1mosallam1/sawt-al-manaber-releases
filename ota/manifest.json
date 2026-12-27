@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.0.0",
-  "buildNumber": 1,
-  "releasedAt": "2026-12-27T16:45:57.601Z",
-  "changelog": "الإصدار الأول من تطبيق صوت المنابر الإسلامية — مكتبة الخطب والمحاضرات، القرآن الكريم والأذكار، ومواقيت الصلاة.",
+  "version": "1.0.1",
+  "buildNumber": 2,
+  "releasedAt": "2026-12-27T16:58:05.420Z",
+  "changelog": "إضافة صفحات مستقلة لكل شيخ لعرض كل خطبه ودروسه في مكان واحد، مع تصنيف تلقائي لاسم الشيخ ومُجهّز منشورات فيسبوك من لوحة الإدارة.",
   "minNativeVersion": 1,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
   "apkVersion": "1.0.0",
   "apkVersionCode": 1,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3139221,
+  "totalSize": 3157870,
   "fileCount": 14,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,28 +36,28 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-C89_F9Db.js": {
-      "hash": "4d5fe6631ffa89e0a32713a0b1de5ad4c0feee9cb9f34c08dae2bc0470ee0c61",
-      "size": 132969
+    "assets/index-BxBEpiri.js": {
+      "hash": "dc109884031e4ed0a7bbd57f45fb23389e43441fe5c1e07ccaf865508124a078",
+      "size": 150276
     },
-    "assets/index-EjIAtkSV.css": {
-      "hash": "364cf3bb91ea6105d86b286432b6797b32bcb9bcff70181a7420c6c010729f79",
-      "size": 49093
+    "assets/index-DRt8vM_1.css": {
+      "hash": "5cb4db2cb1a3b5998e568b919dcba9c91f004d852a5d879d7e579423e7b38176",
+      "size": 50001
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-DZSvCb5Y.js": {
-      "hash": "7125b921890a39798dbcea1b9e2e457f0e5e089678f499c54031d2907ed18170",
-      "size": 18953
+    "assets/vendor-icons-Bktay2HV.js": {
+      "hash": "21a66b5ded98b88ea0843413514be4c8af4e4a3547516072155d5660c9182152",
+      "size": 19387
     },
     "assets/vendor-react-CI6SGl1L.js": {
       "hash": "61fa7acd80a40d8a88eac669eefe8d57cd8e06d330835535e72f873b13dc3410",
       "size": 223078
     },
     "index.html": {
-      "hash": "08f813a83a136488abcc0afa2a71e27fcc9b5c0b4618abd570c3dff0d66bb91b",
+      "hash": "0f92220288029fb6acb856c44e2d55087729a3022445766b727c660fe2db5360",
       "size": 1927
     },
     "manifest.webmanifest": {
