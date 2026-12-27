@@ -1,9 +1,9 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.0.1",
-  "buildNumber": 2,
-  "releasedAt": "2026-12-27T16:58:05.420Z",
-  "changelog": "إضافة صفحات مستقلة لكل شيخ لعرض كل خطبه ودروسه في مكان واحد، مع تصنيف تلقائي لاسم الشيخ ومُجهّز منشورات فيسبوك من لوحة الإدارة.",
+  "version": "1.0.2",
+  "buildNumber": 3,
+  "releasedAt": "2026-12-27T17:07:32.223Z",
+  "changelog": "استيراد الأرشيف الكامل لقناة صوت المنابر 2 (2,161 فيديو ومقطع قصير) وتوزيعها تلقائياً على صفحات 60 شيخاً مع تحميل سريع وترقيم صفحات سلس.",
   "minNativeVersion": 1,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
   "apkVersion": "1.0.0",
