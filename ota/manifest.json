@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.4.0",
-  "buildNumber": 9,
-  "releasedAt": "2026-12-27T20:55:53.606Z",
-  "changelog": "تبسيط الشريط السفلي إلى 4 أقسام مريحة (الرئيسية · علوم القرآن · المكتبة · المنبر)، وجمع كل ما يخص القرآن في قسم «علوم القرآن» (المصحف، التفسير المرئي، الباحث القرآني، علاماتي وملاحظاتي، الصلاة والأذكار).",
+  "version": "1.4.1",
+  "buildNumber": 10,
+  "releasedAt": "2026-12-27T21:11:20.386Z",
+  "changelog": "إزالة الفيديوهات تماماً من قسم علوم القرآن وتحويل تبويب «إضافاتي» لإضافة موضوعاتك المكتوبة (تجويد، تفسير مكتوب، أسباب النزول، متشابهات، قراءات، فوائد)، وإبراز فيديوهات التفسير والتلاوات داخل المكتبة مع عدّادات، وتحسين اللون العاجي الدافئ للمصحف.",
   "minNativeVersion": 3,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
-  "apkVersion": "1.4.0",
-  "apkVersionCode": 7,
+  "apkVersion": "1.4.1",
+  "apkVersionCode": 8,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3634432,
+  "totalSize": 3640248,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,20 +36,20 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-CVQAdXD-.css": {
-      "hash": "2dec0af13fa092009395ef9c44c68d6b4e0d0a987a4c28f186ec64ca58e60866",
-      "size": 56688
+    "assets/index-CWQ-xM5L.js": {
+      "hash": "01fd423d4f1479d20f59575b6ce2a12d7621287788bba3b510f66f25f793e1d3",
+      "size": 278978
     },
-    "assets/index-DJkDYz10.js": {
-      "hash": "83443b36cd8481814b79fc4edc0f9564adef24b318d41c569872e6f73c263048",
-      "size": 273129
+    "assets/index-DtkMFIrr.css": {
+      "hash": "bc01e5eeb87d25a4cd844e2613df0ceed4f821b8ad9695a1e70b1ddf3abccb63",
+      "size": 56655
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-CoSKX_7h.js": {
-      "hash": "d05550e061a39bc682d1de225e3de7b5525d9c27c8cf1d605a042a80ffcada67",
+    "assets/vendor-icons-BIbUOhRB.js": {
+      "hash": "a0973286b48b0f05cb9d4d368f15271099d53858ed4151ceea1777fa8cc01105",
       "size": 24739
     },
     "assets/vendor-react-CI6SGl1L.js": {
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "172d4db0b36058d39c19a93df79ac88070817dcbb7d48ff9b0182a6cc00296b6",
+      "hash": "6b5e71ef94214220e4041b367389d03ae2a58aa9bcb841f2f0225f6cd49f322f",
       "size": 1927
     },
     "manifest.webmanifest": {
