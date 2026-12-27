@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.1.1",
-  "buildNumber": 5,
-  "releasedAt": "2026-12-27T20:01:09.287Z",
-  "changelog": "إصلاح كامل لبدء تشغيل التطبيق على جميع إصدارات أندرويد (7 إلى 16)، تعطيل ذاكرة التخزين المؤقت القديمة داخل التطبيق، مسح تلقائي لملفات التحديث القديمة، وتحسين عرض الخطوط والصور والصوتيات.",
+  "version": "1.2.0",
+  "buildNumber": 6,
+  "releasedAt": "2026-12-27T20:18:07.873Z",
+  "changelog": "إضافة المصحف التفاعلي كلمة بكلمة (شبيه تطبيق سورة) عبر Quranpedia API: المعنى السريع، التصريف، الإعراب، القراءات، 10 تفاسير كاملة، المأثور، التدبرات، الفتاوى، المتشابهات، علوم السورة، التلوين والتعليقات والفواصل، مع الاستماع لكل كلمة منفردة أو للآية كاملة.",
   "minNativeVersion": 3,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
-  "apkVersion": "1.1.1",
-  "apkVersionCode": 3,
+  "apkVersion": "1.2.0",
+  "apkVersionCode": 4,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3548736,
+  "totalSize": 3591535,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,21 +36,21 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-B4_rDFn_.js": {
-      "hash": "a9232a68b3a0a2f950be5b7b79e135192d085287aa0237b6d60f48b31f618d44",
-      "size": 195971
+    "assets/index-CNux9Vy4.js": {
+      "hash": "dffa9518da92304e5d943ff59ab424290cb715b2fe2399e0940a537e66ccae20",
+      "size": 232555
     },
-    "assets/index-BtQ8Fycx.css": {
-      "hash": "d9a250e19ebf24c4927ad783b8023eae1f89bc84aa028fd6bfeffe3f87f95d87",
-      "size": 49712
+    "assets/index-Cy7tH81z.css": {
+      "hash": "3320639b93a732ed410fcfa60165fee69a44e17dbb272dace893daf0bd58dc32",
+      "size": 54365
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-DbNaTXI2.js": {
-      "hash": "57543f8f962479397b0592a84571f17612ef681552e085d6b7897608600ad587",
-      "size": 23177
+    "assets/vendor-icons-AKSbTqzz.js": {
+      "hash": "43b2f1d44e9441bc0773447653bad6361f34c47b665e9c2ff2297eaa58054253",
+      "size": 24739
     },
     "assets/vendor-react-CI6SGl1L.js": {
       "hash": "61fa7acd80a40d8a88eac669eefe8d57cd8e06d330835535e72f873b13dc3410",
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "46d9644f512b0b297ffc51644ec3c4bc7e73ae686c9826b15755988a8c33f41a",
+      "hash": "66001e2f90a8da2df5a78ac46c1d6a0910a2f7fb356a401cf2ee7d9da9b4af76",
       "size": 1927
     },
     "manifest.webmanifest": {
