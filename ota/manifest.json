@@ -1,15 +1,15 @@
 {
   "appId": "com.manaber.islamic",
-  "version": "1.3.0",
-  "buildNumber": 8,
-  "releasedAt": "2026-12-27T20:47:28.078Z",
-  "changelog": "ترقية صفحة المصحف إلى نسخة مصحف المدينة الجديد (١٥ سطراً بخط QPC V2 الأصلي لكل صفحة)، تشغيل مستمر للصوت بدون انقطاع عند دخول الصفحات والتنقل بين الأقسام مع مشغل عائم، وتظليل مباشر للكلمة التي يقرأها القارئ بالضبط مع تقليب الصفحة تلقائياً.",
+  "version": "1.4.0",
+  "buildNumber": 9,
+  "releasedAt": "2026-12-27T20:55:53.606Z",
+  "changelog": "تبسيط الشريط السفلي إلى 4 أقسام مريحة (الرئيسية · علوم القرآن · المكتبة · المنبر)، وجمع كل ما يخص القرآن في قسم «علوم القرآن» (المصحف، التفسير المرئي، الباحث القرآني، علاماتي وملاحظاتي، الصلاة والأذكار).",
   "minNativeVersion": 3,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
-  "apkVersion": "1.3.0",
-  "apkVersionCode": 6,
+  "apkVersion": "1.4.0",
+  "apkVersionCode": 7,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3619082,
+  "totalSize": 3634432,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,20 +36,20 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-DMRgUfK_.css": {
-      "hash": "9d3634a7cb386d0227d9852e068436dda7e6c8d12eaac8aec29fd222edf98096",
-      "size": 56552
+    "assets/index-CVQAdXD-.css": {
+      "hash": "2dec0af13fa092009395ef9c44c68d6b4e0d0a987a4c28f186ec64ca58e60866",
+      "size": 56688
     },
-    "assets/index-bDIHjxXJ.js": {
-      "hash": "d8125c688281f48b6ffaf89e0f58fc29cea6e86a07ac844503a102f258cd4185",
-      "size": 257915
+    "assets/index-DJkDYz10.js": {
+      "hash": "83443b36cd8481814b79fc4edc0f9564adef24b318d41c569872e6f73c263048",
+      "size": 273129
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-DjKp0JqG.js": {
-      "hash": "0486ffe7374c11c0ba010b84bfb8820cf3a8d4199dff33243387af207fb60f12",
+    "assets/vendor-icons-CoSKX_7h.js": {
+      "hash": "d05550e061a39bc682d1de225e3de7b5525d9c27c8cf1d605a042a80ffcada67",
       "size": 24739
     },
     "assets/vendor-react-CI6SGl1L.js": {
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "0556eff0ce4a73243d1aa2626b2249978a67993f761b0271de9981e7315b7f80",
+      "hash": "172d4db0b36058d39c19a93df79ac88070817dcbb7d48ff9b0182a6cc00296b6",
       "size": 1927
     },
     "manifest.webmanifest": {
