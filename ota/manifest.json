@@ -1,0 +1,72 @@
+{
+  "appId": "com.manaber.islamic",
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "releasedAt": "2026-12-27T16:41:30.057Z",
+  "changelog": "الإصدار الأول من تطبيق صوت المنابر الإسلامية — مكتبة الخطب والمحاضرات، القرآن الكريم والأذكار، ومواقيت الصلاة.",
+  "minNativeVersion": 1,
+  "apkUrl": "https://github.com/1mosallam1/sawt-al-manaber-releases/releases/latest/download/sawt-al-manaber.apk",
+  "apkVersion": "1.0.0",
+  "apkVersionCode": 1,
+  "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
+  "totalSize": 3138461,
+  "fileCount": 14,
+  "files": {
+    "assets/app-icon.jpg": {
+      "hash": "c42d7aef2905d447092c13cc250bd0f2aee68021f3a44f8383252b3a9fc42c3c",
+      "size": 523904
+    },
+    "assets/apple-touch-icon.png": {
+      "hash": "b1d1bc4c6394e6e7d4eb4f30915f998754f866d2d52cdd6394f39df03d460c98",
+      "size": 43308
+    },
+    "assets/channel-emblem.jpg": {
+      "hash": "940d7aaf8ec46bce956e3f171bb93d05946d127089b6cae526650edca91d2683",
+      "size": 547618
+    },
+    "assets/hero-haram.jpg": {
+      "hash": "f29b30b33dcfde76f1286b4b64692de1b65ab46f34eb729eb68f74be6a18a36e",
+      "size": 764550
+    },
+    "assets/icon-192.png": {
+      "hash": "388f900b561751a0910cae911e538b280ece18f72bb0f6afca2cc65fcd27f064",
+      "size": 49086
+    },
+    "assets/icon-512.png": {
+      "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
+      "size": 316688
+    },
+    "assets/index-BtFjS1Cj.css": {
+      "hash": "47c50c05b5158229c7cbd3e5033d0c3ea58fc36646ca09f13678d7506b36bd15",
+      "size": 48332
+    },
+    "assets/index-mb7FSFXi.js": {
+      "hash": "b2eae1ed8ba1d61e715865a1e7ad616f819ab64f37d1a007e0ea8ea3690b5cc6",
+      "size": 132970
+    },
+    "assets/vendor-firebase-BndMFabT.js": {
+      "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
+      "size": 465719
+    },
+    "assets/vendor-icons-DZSvCb5Y.js": {
+      "hash": "7125b921890a39798dbcea1b9e2e457f0e5e089678f499c54031d2907ed18170",
+      "size": 18953
+    },
+    "assets/vendor-react-CI6SGl1L.js": {
+      "hash": "61fa7acd80a40d8a88eac669eefe8d57cd8e06d330835535e72f873b13dc3410",
+      "size": 223078
+    },
+    "index.html": {
+      "hash": "66cfa71a6349b580dc8446c126c2be3f8d7ffcaa9a5f10058e0fed57741bbb22",
+      "size": 1927
+    },
+    "manifest.webmanifest": {
+      "hash": "dd8e8332a1cdf5ac9792c65097783d14082dc3fb680053a57afa2992939e350f",
+      "size": 756
+    },
+    "sw.js": {
+      "hash": "0ad07434782cb60c3bab2657e6221df362e6d6da6db2e19cdb4704d82c437913",
+      "size": 1572
+    }
+  }
+}

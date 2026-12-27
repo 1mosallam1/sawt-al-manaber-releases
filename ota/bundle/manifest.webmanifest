@@ -1,0 +1,26 @@
+{
+  "name": "صوت المنابر الإسلامية",
+  "short_name": "صوت المنابر",
+  "description": "نور يهدي الطريق ويوقظ القلوب — مكتبة الخطب والمحاضرات والقرآن الكريم والأذكار ومواقيت الصلاة.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#FAF7F2",
+  "theme_color": "#6B1D2A",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
