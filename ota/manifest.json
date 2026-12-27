@@ -2,15 +2,15 @@
   "appId": "com.manaber.islamic",
   "version": "1.0.2",
   "buildNumber": 3,
-  "releasedAt": "2026-12-27T17:07:32.223Z",
+  "releasedAt": "2026-12-27T17:08:16.750Z",
   "changelog": "استيراد الأرشيف الكامل لقناة صوت المنابر 2 (2,161 فيديو ومقطع قصير) وتوزيعها تلقائياً على صفحات 60 شيخاً مع تحميل سريع وترقيم صفحات سلس.",
   "minNativeVersion": 1,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
   "apkVersion": "1.0.0",
   "apkVersionCode": 1,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3157870,
-  "fileCount": 14,
+  "totalSize": 3502506,
+  "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
       "hash": "c42d7aef2905d447092c13cc250bd0f2aee68021f3a44f8383252b3a9fc42c3c",
@@ -36,13 +36,13 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-BxBEpiri.js": {
-      "hash": "dc109884031e4ed0a7bbd57f45fb23389e43441fe5c1e07ccaf865508124a078",
-      "size": 150276
+    "assets/index-C1TWqyrl.css": {
+      "hash": "321bef6f7c988160dd698923c3c38fe6d1e9c706288725de17b2538a412cabac",
+      "size": 50244
     },
-    "assets/index-DRt8vM_1.css": {
-      "hash": "5cb4db2cb1a3b5998e568b919dcba9c91f004d852a5d879d7e579423e7b38176",
-      "size": 50001
+    "assets/index-DJmn5A2w.js": {
+      "hash": "c3ffd0ab690570f0e87abe9f3972677cc85a19ee1beb7dfcaa3fb6996c18f45e",
+      "size": 152999
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
@@ -56,8 +56,12 @@
       "hash": "61fa7acd80a40d8a88eac669eefe8d57cd8e06d330835535e72f873b13dc3410",
       "size": 223078
     },
+    "data/youtube-archive.json": {
+      "hash": "8990ce9af9e88198815c8a9e4e1d255a80a4d75a5d8dbc83e11a9c4eb9511386",
+      "size": 341670
+    },
     "index.html": {
-      "hash": "0f92220288029fb6acb856c44e2d55087729a3022445766b727c660fe2db5360",
+      "hash": "5336b6f56330ee0b29d63b9d0438884cf88d7a93bc6b8c06fe72092c5f354223",
       "size": 1927
     },
     "manifest.webmanifest": {
