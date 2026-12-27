@@ -2,14 +2,14 @@
   "appId": "com.manaber.islamic",
   "version": "1.1.0",
   "buildNumber": 4,
-  "releasedAt": "2026-12-27T17:21:40.792Z",
+  "releasedAt": "2026-12-27T17:22:24.949Z",
   "changelog": "إصلاح شريط الحالة العلوي، إصلاح تباين بطاقة الشيخ، إصلاح تشغيل صوت القرآن مع التنزيل بدون إنترنت، إضافة وضع صفحات المصحف الكاملة مع اختيار تنزيل صفحات محددة، صفحة الإعدادات، نافذة تأكيد الخروج من الفيديو والتطبيق، وشاشة دخول بحساب جوجل من الجهاز.",
   "minNativeVersion": 2,
   "apkUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/apk/sawt-al-manaber.apk",
   "apkVersion": "1.1.0",
   "apkVersionCode": 2,
   "bundleBaseUrl": "https://raw.githubusercontent.com/1mosallam1/sawt-al-manaber-releases/main/ota/bundle",
-  "totalSize": 3502506,
+  "totalSize": 3552207,
   "fileCount": 15,
   "files": {
     "assets/app-icon.jpg": {
@@ -36,21 +36,21 @@
       "hash": "7647bca45599b3ca6ea6917818546c76021551715c2c20e58ab209095b9ff108",
       "size": 316688
     },
-    "assets/index-C1TWqyrl.css": {
-      "hash": "321bef6f7c988160dd698923c3c38fe6d1e9c706288725de17b2538a412cabac",
-      "size": 50244
+    "assets/index-CNHueT64.css": {
+      "hash": "3e210bee5a98208b04d447f952c3350bb5722c739edd23dd499d322550f6e4d9",
+      "size": 53530
     },
-    "assets/index-DJmn5A2w.js": {
-      "hash": "c3ffd0ab690570f0e87abe9f3972677cc85a19ee1beb7dfcaa3fb6996c18f45e",
-      "size": 152999
+    "assets/index-D6YsU2L6.js": {
+      "hash": "7e304895c29a1c2e40cc48451f67ad86b0a2e82696d74c24989798ec807df55d",
+      "size": 195624
     },
     "assets/vendor-firebase-BndMFabT.js": {
       "hash": "fa2533e3fedafaa4dd0288d3d136a280555dc723397ea35ce49073b1e9385886",
       "size": 465719
     },
-    "assets/vendor-icons-Bktay2HV.js": {
-      "hash": "21a66b5ded98b88ea0843413514be4c8af4e4a3547516072155d5660c9182152",
-      "size": 19387
+    "assets/vendor-icons-DbNaTXI2.js": {
+      "hash": "57543f8f962479397b0592a84571f17612ef681552e085d6b7897608600ad587",
+      "size": 23177
     },
     "assets/vendor-react-CI6SGl1L.js": {
       "hash": "61fa7acd80a40d8a88eac669eefe8d57cd8e06d330835535e72f873b13dc3410",
@@ -61,7 +61,7 @@
       "size": 341670
     },
     "index.html": {
-      "hash": "5336b6f56330ee0b29d63b9d0438884cf88d7a93bc6b8c06fe72092c5f354223",
+      "hash": "ded68edb09de87123dd9d438e900d9adbe3be926ad12ef5799ab60ee8ce4ab04",
       "size": 1927
     },
     "manifest.webmanifest": {
